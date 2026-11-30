@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BẢN MỘC COFFEE
 
-## Getting Started
+Website cửa hàng cà phê, xây dựng trên cấu hình Next.js App Router, React và
+TypeScript hiện có.
 
-First, run the development server:
+## Chạy dự án
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Mở [http://localhost:3006](http://localhost:3006). Chạy `npm run lint` để kiểm
+tra ESLint và `npm run build` để tạo bản production.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Cấu trúc nội dung
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/(website)/`: trang chủ và các route nội dung dùng chung header/footer.
+- `src/components/`: component bố cục, trang chủ, thực đơn, ưu đãi, gallery và UI.
+- `src/data/`: nội dung thương hiệu, điều hướng, sản phẩm, danh mục, ưu đãi,
+  sự kiện, gallery và địa điểm.
+- `src/types/`: kiểu dữ liệu dùng chung.
+- `src/styles/`: design tokens và hiệu ứng CSS.
+- `public/images/`: vị trí dành cho logo, ảnh hero, sản phẩm, không gian,
+  ưu đãi, giới thiệu và cửa hàng.
 
-## Learn More
+## Thay nội dung mẫu
 
-To learn more about Next.js, take a look at the following resources:
+- Logo: đặt file chính thức trong `public/images/brand/`, sau đó cấu hình
+  `logoPath` trong `src/data/site.ts`. Khi chưa có logo, website hiển thị
+  wordmark chữ tạm thời.
+- Ảnh: thêm ảnh đã được duyệt vào `public/images/` rồi cập nhật đường dẫn trong
+  `src/data/site.ts`, `src/data/products.ts`, `src/data/gallery.ts`,
+  `src/data/promotions.ts` hoặc `src/data/location.ts`. Giá trị ảnh `null` sẽ
+  hiển thị placeholder.
+- Thực đơn: `src/data/products.ts` hiện chỉ có tên, giá và mô tả mẫu; các giá
+  trị chưa xác nhận để trống và được đánh dấu là dữ liệu mẫu.
+- Địa chỉ, giờ mở cửa, số điện thoại và bản đồ: cấu hình tại
+  `src/data/location.ts`. Liên kết mạng xã hội nằm trong `src/data/site.ts`.
+- Ưu đãi: cập nhật trạng thái, điều kiện và ngày kết thúc trong
+  `src/data/promotions.ts`; nội dung mẫu hiện không được trình bày như ưu đãi
+  đang hoạt động.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Đặt `NEXT_PUBLIC_SITE_URL` trong `.env.local` khi triển khai để metadata và
+sitemap dùng đúng tên miền. Font Google được đóng gói bằng `next/font`. Ảnh
+đang có trong dự án chưa được gán cho sản phẩm/cửa hàng; các vị trí này dùng
+placeholder cho đến khi ảnh chính thức được xác nhận.
