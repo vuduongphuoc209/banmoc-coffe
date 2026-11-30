@@ -1,0 +1,40 @@
+import type { Promotion } from "@/types/promotion";
+
+export const promotions: Promotion[] = [
+  {
+    id: "sample-promotion",
+    slug: "uu-dai-mau",
+    title: "Tên chương trình sẽ được cập nhật",
+    description: "Thông tin ưu đãi chính thức sẽ được Bản Mộc bổ sung tại đây.",
+    image: null,
+    validUntil: null,
+    status: "inactive",
+    featured: true,
+    sample: true,
+    conditions: null,
+  },
+  {
+    id: "sample-promotion-02",
+    slug: "chuong-trinh-mau",
+    title: "Chương trình mẫu",
+    description: "Nội dung và điều kiện áp dụng chưa được cung cấp.",
+    image: null,
+    validUntil: null,
+    status: "inactive",
+    featured: false,
+    sample: true,
+    conditions: null,
+  },
+  {
+    id: "sample-promotion-03",
+    slug: "hoat-dong-mau",
+    title: "Hoạt động mẫu",
+    description: "Thông tin sự kiện hoặc hoạt động sẽ được cập nhật sau.",
+    image: null,
+    validUntil: null,
+    status: "inactive",
+    featured: false,
+    sample: true,
+    conditions: null,
+  },
+];
