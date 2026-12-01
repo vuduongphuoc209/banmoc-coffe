@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SocialLinks } from "@/components/layout/SocialLinks";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { location } from "@/data/location";
@@ -41,24 +42,10 @@ export default function ContactPage() {
         </div>
         <div>
           <p className="eyebrow">{content.social}</p>
-          <div className="contact-socials">
-            {site.socialLinks.some((social) => social.href) ? (
-              site.socialLinks
-                .filter((social) => social.href)
-                .map((social) => (
-                  <a
-                    href={social.href ?? undefined}
-                    key={social.label}
-                    rel="noreferrer"
-                    target="_blank"
-                  >
-                    {social.label}
-                  </a>
-                ))
-            ) : (
-              <p>{content.unavailable}</p>
-            )}
-          </div>
+          <SocialLinks
+            className="contact-socials"
+            socialLinks={site.socialLinks}
+          />
         </div>
         {location.mapUrl && (
           <Link

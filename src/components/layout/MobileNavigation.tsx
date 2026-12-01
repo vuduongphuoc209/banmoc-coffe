@@ -104,7 +104,7 @@ export function MobileNavigation() {
                             key={item.href}
                             onClick={closeMenu}
                         >
-                            <span>0{index + 1}</span>
+                            <span>*</span>
                             {item.label}
                         </Link>
                     ))}
@@ -134,7 +134,8 @@ export function MobileNavigation() {
                 <span />
                 <span />
             </button>
-            {drawer && typeof document !== "undefined" &&
+            {drawer &&
+                typeof document !== "undefined" &&
                 createPortal(drawer, document.body)}
         </div>
     );

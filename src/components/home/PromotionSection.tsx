@@ -28,8 +28,11 @@ export function PromotionSection() {
                     eyebrow={content.eyebrow}
                     title={content.title}
                 />
-                <Link className="text-link" href="/promotions">
-                    Tất cả chương trình <span aria-hidden="true">↗</span>
+                <Link
+                    className="button button--outline button--margin"
+                    href="/promotions"
+                >
+                    Tất cả chương trình
                 </Link>
             </div>
             {featuredPromotion ? (

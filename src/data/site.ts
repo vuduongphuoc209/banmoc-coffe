@@ -48,5 +48,6 @@ export const site = {
     socialLinks: [
         { label: "Facebook", href: null as string | null },
         { label: "Instagram", href: null as string | null },
+        { label: "TikTok", href: null as string | null },
     ],
 };
