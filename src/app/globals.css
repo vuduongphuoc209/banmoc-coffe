@@ -1102,7 +1102,7 @@ button.gallery-grid__item {
   margin-bottom: 0;
 }
 
-/* Shared page layout — src/app/(website)/*/page.tsx */
+/* Shared page layout — src/app/(website) page.tsx*/
 .page-section {
   min-height: 64vh;
   padding-block: var(--section-space);
