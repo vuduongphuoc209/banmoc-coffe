@@ -4,6 +4,7 @@ import { SectionHeading } from "../../components/ui/SectionHeading";
 import { SectionWrapper } from "../../components/ui/SectionWrapper";
 import { galleryItems } from "../../data/gallery";
 import { homeContent } from "../../data/home";
+import { EyeOutlined } from "@ant-design/icons/es/icons/index";
 
 export function OurSpaceSection() {
     const content = homeContent.ourSpace;
@@ -22,7 +23,10 @@ export function OurSpaceSection() {
             <GalleryGrid items={galleryItems.slice(0, 5)} />
             <div className="section__footer section__footer--right">
                 <Link className="text-link" href="/gallery">
-                    Khám phá không gian <span aria-hidden="true">↗</span>
+                    Khám phá không gian{" "}
+                    <span aria-hidden="true">
+                        <EyeOutlined />
+                    </span>
                 </Link>
             </div>
         </SectionWrapper>

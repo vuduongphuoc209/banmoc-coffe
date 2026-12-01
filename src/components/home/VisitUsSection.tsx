@@ -4,6 +4,7 @@ import { location } from "../../data/location";
 import { ImagePlaceholder } from "../../components/ui/ImagePlaceholder";
 import { SectionWrapper } from "../../components/ui/SectionWrapper";
 import { homeContent } from "../../data/home";
+import { EyeOutlined } from "@ant-design/icons/es/icons/index";
 
 export function VisitUsSection() {
     const content = homeContent.visit;
@@ -64,7 +65,10 @@ export function VisitUsSection() {
                         </a>
                     ) : (
                         <Link className="button button--light" href="/contact">
-                            Thông tin ghé thăm <span aria-hidden="true">↗</span>
+                            Thông tin ghé thăm{" "}
+                            <span aria-hidden="true">
+                                <EyeOutlined />
+                            </span>
                         </Link>
                     )}
                 </div>

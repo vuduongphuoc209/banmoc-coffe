@@ -370,6 +370,7 @@ dd {
 
 .text-link:hover span {
   transform: translate(2px, -2px);
+  
 }
 
 .hero {

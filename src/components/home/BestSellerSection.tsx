@@ -4,6 +4,7 @@ import { SectionHeading } from "../../components/ui/SectionHeading";
 import { SectionWrapper } from "../../components/ui/SectionWrapper";
 import { homeContent } from "../../data/home";
 import { products } from "../../data/products";
+import { EyeOutlined } from "@ant-design/icons/es/icons/index";
 
 export function BestSellerSection() {
     const featuredProducts = products
@@ -32,11 +33,15 @@ export function BestSellerSection() {
             <MenuList items={featuredProducts} />
             <div className="section__footer">
                 <p className="sample-notice">
-                    Sản phẩm và giá đều là mẫu, chưa phải thông tin kinh doanh
-                    thực tế.
+                    Sẩn phẩm hiện thị là thực tế , thông tin có thể truy cập
+                    ngay tại cửa hàng. <br />
+                    Bạn hãy ghé thăm để trải nghiệm những món ăn tuyệt vời này.
                 </p>
                 <Link className="text-link" href="/menu">
-                    Xem toàn bộ thực đơn <span aria-hidden="true">↗</span>
+                    Xem toàn bộ thực đơn{" "}
+                    <span aria-hidden="true">
+                        <EyeOutlined />
+                    </span>
                 </Link>
             </div>
         </SectionWrapper>
