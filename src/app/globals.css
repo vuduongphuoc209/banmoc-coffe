@@ -1,3 +1,4 @@
+/* Global reset, typography, and document defaults — src/app/globals.css */
 :root {
   color-scheme: light;
   font-family: var(--font-body);
@@ -81,6 +82,7 @@ dd {
   clip-path: inset(50%);
 }
 
+/* Accessibility helpers — src/app/layout.tsx and shared page layouts */
 .skip-link {
   position: fixed;
   z-index: 100;
@@ -101,6 +103,7 @@ dd {
   margin-inline: auto;
 }
 
+/* Announcement bar — src/components/layout/AnnouncementBar.tsx */
 .announcement-bar {
   display: grid;
   min-height: 34px;
@@ -117,6 +120,7 @@ dd {
   margin: 0;
 }
 
+/* Site header and brand logo — src/components/layout/Header.tsx, BrandLogo.tsx */
 .site-header {
   position: sticky;
   z-index: 30;
@@ -168,6 +172,7 @@ dd {
   color: var(--color-paper);
 }
 
+/* Desktop navigation — src/components/layout/DesktopNavigation.tsx */
 .desktop-navigation {
   display: flex;
   align-items: center;
@@ -188,6 +193,7 @@ dd {
   color: var(--color-accent);
 }
 
+/* Shared buttons — src/components/ui/Button.tsx; header CTA: src/components/layout/Header.tsx */
 .button {
   display: inline-flex;
   min-height: 48px;
@@ -256,6 +262,7 @@ dd {
   display: none;
 }
 
+/* Shared section and text primitives — src/components/ui/SectionWrapper.tsx, SectionHeading.tsx */
 .eyebrow {
   margin-bottom: var(--space-2);
   color: var(--color-accent);
@@ -373,6 +380,7 @@ dd {
   
 }
 
+/* Home hero — src/components/home/HeroSection.tsx */
 .hero {
   padding-block: var(--space-4) var(--section-space);
   background: var(--color-background);
@@ -487,6 +495,7 @@ dd {
   border-top: 1px solid var(--color-border);
 }
 
+/* Shared image fallback — src/components/ui/ImagePlaceholder.tsx */
 .image-placeholder {
   position: relative;
   display: flex;
@@ -544,6 +553,7 @@ dd {
   line-height: 1.15;
 }
 
+/* Brand introduction — src/components/home/BrandIntro.tsx */
 .brand-intro {
   display: grid;
   grid-template-columns: 1fr 0.9fr;
@@ -613,6 +623,7 @@ dd {
   font-style: italic;
 }
 
+/* Brand values — src/components/home/ValuesSection.tsx */
 .values-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -647,6 +658,7 @@ dd {
   line-height: 1.8;
 }
 
+/* Product cards and badges — src/components/menu/ProductCard.tsx, src/components/ui/Badge.tsx */
 .product-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -759,6 +771,7 @@ dd {
   margin: 0;
 }
 
+/* Gallery grid and lightbox — src/components/gallery/GalleryGrid.tsx, GalleryLightbox.tsx */
 .gallery-grid {
   display: grid;
   min-height: 440px;
@@ -855,6 +868,7 @@ button.gallery-grid__item {
   font-size: 28px;
 }
 
+/* Promotion cards and home promotion layout — src/components/promotions/PromotionCard.tsx, src/components/home/PromotionSection.tsx */
 .promotion-layout {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
@@ -944,6 +958,7 @@ button.gallery-grid__item {
   margin-top: auto;
 }
 
+/* Visit/location section — src/components/home/VisitUsSection.tsx */
 .visit-section__grid {
   display: grid;
   grid-template-columns: 1fr 0.9fr;
@@ -1018,6 +1033,7 @@ button.gallery-grid__item {
   text-underline-offset: 3px;
 }
 
+/* Site footer — src/components/layout/Footer.tsx */
 .site-footer {
   padding-top: var(--space-5);
   color: color-mix(in srgb, var(--color-paper) 80%, transparent);
@@ -1086,6 +1102,7 @@ button.gallery-grid__item {
   margin-bottom: 0;
 }
 
+/* Shared page layout — src/app/(website)/*/page.tsx */
 .page-section {
   min-height: 64vh;
   padding-block: var(--section-space);
@@ -1101,6 +1118,7 @@ button.gallery-grid__item {
   margin-inline: auto;
 }
 
+/* Menu search and category filters — src/components/menu/MenuFilter.tsx */
 .menu-search {
   display: flex;
   max-width: 520px;
@@ -1162,6 +1180,7 @@ button.gallery-grid__item {
   text-align: center;
 }
 
+/* Empty states — src/components/ui/EmptyState.tsx */
 .empty-state {
   display: grid;
   min-height: 220px;
@@ -1194,6 +1213,7 @@ button.gallery-grid__item {
   font-size: 12px;
 }
 
+/* Menu/promotion detail pages — src/app/(website)/menu/[slug]/page.tsx, src/app/(website)/promotions/[slug]/page.tsx */
 .detail-page {
   display: grid;
   min-height: 64vh;
@@ -1246,6 +1266,7 @@ button.gallery-grid__item {
   padding-bottom: var(--section-space);
 }
 
+/* About page subsections — src/app/(website)/about/page.tsx */
 .related-products h2,
 .subsection-title,
 .promotion-conditions h2 {
@@ -1264,6 +1285,7 @@ button.gallery-grid__item {
   margin-top: var(--space-5);
 }
 
+/* Promotion detail and terms — src/app/(website)/promotions/[slug]/page.tsx */
 .promotion-history {
   margin-top: var(--space-5);
 }
@@ -1294,6 +1316,7 @@ button.gallery-grid__item {
   font-size: 12px;
 }
 
+/* Contact page — src/app/(website)/contact/page.tsx */
 .contact-card {
   display: grid;
   max-width: 900px;
@@ -1329,6 +1352,7 @@ button.gallery-grid__item {
   justify-self: start;
 }
 
+/* Status/message pages — src/app/error.tsx, not-found.tsx, loading.tsx */
 .message-page {
   display: flex;
   min-height: 55vh;
@@ -1372,6 +1396,7 @@ button.gallery-grid__item {
   margin-bottom: 0;
 }
 
+/* Back-to-top control — src/components/ui/BackToTop.tsx */
 .back-to-top {
   position: fixed;
   z-index: 20;
@@ -1389,6 +1414,7 @@ button.gallery-grid__item {
   font-size: 18px;
 }
 
+/* Tablet adjustments for shared layout and home hero */
 @media (max-width: 1100px) {
   :root {
     --container-gutter: 32px;
@@ -1414,6 +1440,7 @@ button.gallery-grid__item {
   }
 }
 
+/* Mobile navigation and responsive page layouts */
 @media (max-width: 760px) {
   :root {
     --container-gutter: 20px;
@@ -1429,6 +1456,7 @@ button.gallery-grid__item {
     display: none;
   }
 
+  /* Mobile drawer — src/components/layout/MobileNavigation.tsx */
   .mobile-navigation {
     display: block;
   }
@@ -1534,6 +1562,7 @@ button.gallery-grid__item {
     margin-top: auto;
   }
 
+  /* Home hero and content sections — src/components/home/* */
   .hero {
     padding-block: var(--space-4) var(--section-space);
   }
@@ -1606,6 +1635,7 @@ button.gallery-grid__item {
     margin: 0 0 var(--space-3);
   }
 
+  /* Responsive gallery — src/components/gallery/GalleryGrid.tsx */
   .gallery-grid {
     min-height: 0;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1624,6 +1654,7 @@ button.gallery-grid__item {
     grid-row: span 2;
   }
 
+  /* Responsive promotions — src/components/home/PromotionSection.tsx, src/components/promotions/PromotionCard.tsx */
   .promotion-layout {
     grid-template-columns: 1fr;
   }
@@ -1642,6 +1673,7 @@ button.gallery-grid__item {
     padding: var(--space-2);
   }
 
+  /* Responsive visit section and footer — src/components/home/VisitUsSection.tsx, src/components/layout/Footer.tsx */
   .visit-section__grid {
     grid-template-columns: 1fr;
     gap: var(--space-4);
@@ -1675,6 +1707,7 @@ button.gallery-grid__item {
   }
 }
 
+/* Small-phone refinements */
 @media (max-width: 480px) {
   .announcement-bar {
     min-height: 30px;
