@@ -3,9 +3,8 @@ export const pageContent = {
         eyebrow: "THỰC ĐƠN",
         title: "Những lựa chọn thân quen.",
         description:
-            "Danh sách và giá món sẽ được cập nhật sau khi có thông tin chính thức.",
-        sampleNotice:
-            "Đây là dữ liệu mẫu để xem giao diện, không phải thực đơn hoặc giá bán thực tế.",
+            "Khám phá các món cà phê, sữa chua lắc, trà và nước ép tại Bản Mộc.",
+        sampleNotice: "Hình ảnh món sẽ được bổ sung sau.",
     },
     about: {
         eyebrow: "VỀ CHÚNG TÔI",

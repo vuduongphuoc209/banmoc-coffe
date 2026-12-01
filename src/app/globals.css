@@ -703,6 +703,13 @@ dd {
   left: var(--space-1);
 }
 
+.detail-page__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+}
+
 .badge {
   display: inline-flex;
   min-height: 23px;
@@ -1299,7 +1306,7 @@ button.gallery-grid__item {
 
 .detail-page__content > p:not(.eyebrow, .detail-page__price, .sample-notice) {
   color: var(--color-text-secondary);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.9;
 }
 
@@ -1307,7 +1314,8 @@ button.gallery-grid__item {
   margin-block: var(--space-3);
   color: var(--color-accent);
   font-family: var(--font-heading);
-  font-size: 24px;
+  font-size: 50px;
+
 }
 
 .related-products {

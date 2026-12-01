@@ -1,4 +1,4 @@
-export const productCategoryIds = ["coffee", "tea", "juice", "other"] as const;
+export const productCategoryIds = ["coffee", "yogurt", "tea", "juice"] as const;
 
 export type ProductCategoryId = (typeof productCategoryIds)[number];
 
